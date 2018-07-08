@@ -3,6 +3,6 @@
 This wiki is a place to find all information about InfiniteSpire.
 
 ## Pages
-* Cards
+* [Cards](https://github.com/GraysonnG/InfiniteSpire/wiki/Cards)
 * Relics
 * Events
