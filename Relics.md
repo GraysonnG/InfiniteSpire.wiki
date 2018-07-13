@@ -38,5 +38,5 @@ Icon | Name | Rarity | Event | Description
 
 Icon | Name | Rarity | Mod | Description
 :---: | :---: | :---: | :---:| :---
-![brokenmirror.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/brokenmirror.png) | **Broken Mirror** | **Uncommon** | **Replay The Spire** | At the combat, gain 1 Reflection.
+![brokenmirror.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/brokenmirror.png) | **Broken Mirror** | **Uncommon** | **Replay The Spire** | At the start of combat, gain 1 Reflection.
 ![spectraldust.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/spectraldust.png) | **Spectral Dust** | **Common (Seeker)** | **FruityMod** | Whenever an Ethereal card is Exhausted, deal 2 damage to a random enemy.
