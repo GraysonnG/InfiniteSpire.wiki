@@ -25,7 +25,7 @@ Icon | Name | Rarity | Description
 
 Icon | Name | Rarity | Description
 :---: | :---: | :---: | :---
-![cupcake.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/cupcake.png) | **Cupcake** | **Rare** | Gain 1 Energy per turn. Each turn, after 6 cards played, all cards cost 1 more energy.
+![cupcake.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/cupcake.png) | **Cupcake** | **Boss** | Gain 1 Energy per turn. Each turn, after 6 cards played, all cards cost 1 more energy.
 ![golemsstart.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/golemsstart.png) | **Golem's Mask** | **Boss** | Skip the first turn of each combat, Deal 10% more damage per turn, for the rest of combat.
 
 ## Event
