@@ -4,6 +4,7 @@
 Icon | Name | Rarity | Description
 :---: | :---: | :---: | :---
 ![beetleshell.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/beetleshell.png) | **Beetle Shell** | **Common** | Every 10th time you gain Block from a card, gain double the block.
+![luckyrock.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/luckyrock.png) | **Lucky Rock** | **Common** | Each time you play an attack card, you have a 5% chance to gain Critical.
 ![midasblood.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/midasblood.png) | **Midas Blood** | **Uncommon** | Every time you take HP damage, gain 5 gold.
 ![lycheenut.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/lycheenut.png) | **Lychee Nut** | **Rare** | Upon pick up, lose 25% of your max HP, At the start of combat gain 5 Regen.
 ![magicflask.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/relics/magicflask.png) | **Magic Flask** | **Rare** | At campfires, the rest option may now be taken for free. After 3 uses the flask is no longer useable.
