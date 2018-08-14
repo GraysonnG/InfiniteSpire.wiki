@@ -6,3 +6,4 @@ This wiki is a place to find all information about InfiniteSpire.
 * [Cards](https://github.com/GraysonnG/InfiniteSpire/wiki/Cards)
 * [Relics](https://github.com/GraysonnG/InfiniteSpire/wiki/Relics)
 * Events (Incomplete)
+* Quests (Incomplete)
