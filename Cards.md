@@ -1,6 +1,8 @@
-# Cards
+# Red
 
-Name |  Cost | Type | Color | Description 
-:--- | :---: | :---: | :---: | :---
-**Neurotoxin** | 1 | Skill | Green | Apply 2 Poison. Each time this card is played permanently increase its Poison by 2(3). Exhaust.
-**All For One** | 1 | Attack | Red | Deal 2 Damage. Each time this card is played permanently increase its Attack by 2(3). Exhaust.
+![One For All](https://puu.sh/BqV1r.png) ![One For All Upgrade](https://puu.sh/BqV1y.png)
+
+
+# Green
+![Neurotoxin](https://puu.sh/BqUZP.png) ![Neurotoxin Upgrade](https://puu.sh/BqUZW.png)
+
