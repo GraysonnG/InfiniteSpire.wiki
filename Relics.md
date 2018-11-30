@@ -8,16 +8,17 @@ Icon | Name | Rarity | Description
 ![satchel.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/satchel.png) | **Satchel** | **Common** | At the end of each turn Retain 1 card.
 ![midasblood.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/midasblood.png) | **Midas Blood** | **Uncommon** | Every time you take HP damage, gain 5 gold.
 ![bottledsoul.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/bottledsoul-cracked.png) | **Bottled Soul** | **Uncommon** | Upon pickup, choose an Exhaust card. Whenever you play that card, it no longer Exhausts.
-![jokercard.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/jokercard.png) | **Joker Card** | **Rare** | Every 10th card you play is played twice.
+![jokercard.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/jokercard.png) | **Joker Card** | **Rare** | Every 15th card you play is played twice.
 ![lycheenut.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/lycheenut.png) | **Lychee Nut** | **Rare** | Upon pick up, lose 25% of your max HP, At the start of combat gain 3 Regen.
-![magicflask.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/magicflask.png) | **Magic Flask** | **Rare** | At campfires, the rest option may now be taken for free. After 3 uses the flask is no longer useable.
-
+![magicflask.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/magicflask.png) | **Magic Flask** | **Rare** | At campfires, the rest option may now be taken for free. This consumes 1 use. NL Starts with 3 uses. Kill bosses to gain 2 more uses.
+![eraser](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/eraser.png) | **Eraser** | **Rare** | Restart an elite combat against a different elite. The enemies will be stronger. Can be used 3 times.
+![chaos](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/chaos.png) | **Chaos** | **Shop** | Upon pickup, replace every relic you hold with a random relic.
 
 ## Iconclad
 
 Icon | Name | Rarity | Description
 :---: | :---: | :---: | :---
-![burningsword.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/burningsword.png) | **Burning Sword** | **Common** | At the start of combat, gain 2 Strength.
+![burningsword.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/burningsword.png) | **Burning Sword** | **Boss** | At the start of each turn, gain Critical. The first Attack you play adds a Burn+ to your hand.
 
 ## Defect
 
@@ -29,7 +30,7 @@ Icon | Name | Rarity | Description
 
 Icon | Name | Rarity | Description
 :---: | :---: | :---: | :---
-![cupcake.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/cupcake.png) | **Cupcake** | **Boss** | Gain 1 Energy per turn. Each turn, after 6 cards played, all cards cost 1 more energy.
+![cupcake.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/cupcake.png) | **Cupcake** | **Boss** | Gain 1 energy at the start of your turn. After 3 turns, gain a debuff that lowers your energy by 1 for the rest of that combat.
 ![golemsstart.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/golemsstart.png) | **Golem's Mask** | **Boss** | On the first turn of combat, gain Golem's Might.
 
 ## Event
@@ -37,6 +38,7 @@ Icon | Name | Rarity | Description
 Icon | Name | Rarity | Event | Description
 :---: | :---: | :---: | :---: | :---
 ![blanksblanky.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/blanksblanky.png) | **Blank's Blanky** | **Special** | **Empty Rest Site** | When resting at a Rest Site, heal to full.
+![cubicdiamond](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/cubicdiamond.png) | **Cubic Diamond** | **Special** | **Prism of Light** | Upon pick up, replace your starter relic with a random starter relic.
 
 ## Crossover
 
