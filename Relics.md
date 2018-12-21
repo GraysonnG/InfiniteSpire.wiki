@@ -13,6 +13,7 @@ Icon | Name | Rarity | Description
 ![magicflask.png](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/magicflask.png) | **Magic Flask** | **Rare** | At campfires, the rest option may now be taken for free. This consumes 1 use. NL Starts with 3 uses. Kill bosses to gain 2 more uses.
 ![eraser](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/eraser.png) | **Eraser** | **Rare** | Restart an elite combat against a different elite. The enemies will be stronger. Can be used 3 times.
 ![chaos](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/chaos.png) | **Chaos** | **Shop** | Upon pickup, replace every relic you hold with a random relic.
+![curseddice](https://github.com/GraysonnG/InfiniteSpire/blob/master/src/main/resources/img/infinitespire/relics/curseddice.png) | **Cursed Dice** | **Rare** | Can only be used once! When you would die, shuffle your hand and discard pile into your draw pile, you no longer take damage. If you win before you empty your draw pile and hand, heal 35% max hp. Otherwise you die!
 
 ## Iconclad
 
